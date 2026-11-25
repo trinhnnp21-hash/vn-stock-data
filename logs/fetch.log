@@ -452,3 +452,25 @@
 2026-11-24 20:57:33,857 [INFO] MSN: ✓ 1 dòng
 2026-11-24 20:57:34,001 [INFO] BID: ✓ 1 dòng
 2026-11-24 20:57:34,001 [INFO] === Xong: 10/10 tickers | 10 dòng mới ===
+2026-11-25 20:19:36,056 [INFO] Fetch từ 2026-11-24 → 2026-11-24
+2026-11-25 20:19:36,331 [ERROR] $VCB.VN: possibly delisted; no price data found  (1d 2026-11-24 -> 2026-11-25)
+2026-11-25 20:19:36,332 [WARNING] VCB: Không có data (2026-11-24 → 2026-11-24)
+2026-11-25 20:19:36,420 [ERROR] $VIC.VN: possibly delisted; no price data found  (1d 2026-11-24 -> 2026-11-25)
+2026-11-25 20:19:36,421 [WARNING] VIC: Không có data (2026-11-24 → 2026-11-24)
+2026-11-25 20:19:36,517 [ERROR] $VHM.VN: possibly delisted; no price data found  (1d 2026-11-24 -> 2026-11-25)
+2026-11-25 20:19:36,518 [WARNING] VHM: Không có data (2026-11-24 → 2026-11-24)
+2026-11-25 20:19:36,624 [ERROR] $HPG.VN: possibly delisted; no price data found  (1d 2026-11-24 -> 2026-11-25)
+2026-11-25 20:19:36,624 [WARNING] HPG: Không có data (2026-11-24 → 2026-11-24)
+2026-11-25 20:19:36,716 [ERROR] $TCB.VN: possibly delisted; no price data found  (1d 2026-11-24 -> 2026-11-25)
+2026-11-25 20:19:36,717 [WARNING] TCB: Không có data (2026-11-24 → 2026-11-24)
+2026-11-25 20:19:36,810 [ERROR] $MBB.VN: possibly delisted; no price data found  (1d 2026-11-24 -> 2026-11-25)
+2026-11-25 20:19:36,811 [WARNING] MBB: Không có data (2026-11-24 → 2026-11-24)
+2026-11-25 20:19:36,908 [ERROR] $VNM.VN: possibly delisted; no price data found  (1d 2026-11-24 -> 2026-11-25)
+2026-11-25 20:19:36,908 [WARNING] VNM: Không có data (2026-11-24 → 2026-11-24)
+2026-11-25 20:19:37,000 [ERROR] $FPT.VN: possibly delisted; no price data found  (1d 2026-11-24 -> 2026-11-25)
+2026-11-25 20:19:37,001 [WARNING] FPT: Không có data (2026-11-24 → 2026-11-24)
+2026-11-25 20:19:37,081 [ERROR] $MSN.VN: possibly delisted; no price data found  (1d 2026-11-24 -> 2026-11-25)
+2026-11-25 20:19:37,082 [WARNING] MSN: Không có data (2026-11-24 → 2026-11-24)
+2026-11-25 20:19:37,183 [ERROR] $BID.VN: possibly delisted; no price data found  (1d 2026-11-24 -> 2026-11-25)
+2026-11-25 20:19:37,184 [WARNING] BID: Không có data (2026-11-24 → 2026-11-24)
+2026-11-25 20:19:37,184 [INFO] === Xong: 0/10 tickers | 0 dòng mới ===
